@@ -268,7 +268,7 @@ footer.lp-foot{background:var(--branco);text-align:center;font-size:.84rem;color
           </select>
         </label>
         <label class="lgpd" for="e-ok"><input type="checkbox" id="e-ok">Concordo em receber o e-book e conteúdos da Menu Contábil pelo WhatsApp. Posso pedir para sair quando quiser.</label>
-        <a class="btn off" id="e-send" href="https://wa.me/5585988716021" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Receber o e-book no WhatsApp</a>
+        <a class="btn off" id="e-send" href="https://wa.me/5585996441632" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Receber o e-book no WhatsApp</a>
         <p class="aviso" id="e-aviso" hidden>Preencha seu nome e marque a caixa de consentimento para continuar.</p>
         <p class="note">O WhatsApp abre com a mensagem pronta. É só enviar que mandamos o e-book.</p>
       </form>
@@ -285,7 +285,7 @@ footer.lp-foot{background:var(--branco);text-align:center;font-size:.84rem;color
   const ok=()=>g('e-nome').value.trim()!=='' && g('e-ok').checked;
   function build(){
     const msg=['Olá! Vim pelo '+origem+' e quero receber o e-book gratuito "Do MEI à ME".','Nome: '+g('e-nome').value.trim(),'Segmento: '+g('e-seg').value,'Situação: '+g('e-sit').value,'Autorizo receber o e-book e conteúdos da Menu Contábil pelo WhatsApp.'].join('\n');
-    btn.href='https://wa.me/5585988716021?text='+encodeURIComponent(msg);
+    btn.href='https://wa.me/5585996441632?text='+encodeURIComponent(msg);
     btn.classList.toggle('off',!ok());
     if(ok()) aviso.hidden=true;
   }
