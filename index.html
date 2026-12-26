@@ -13,7 +13,8 @@
 <meta property="og:description" content="Escritório de contabilidade em Fortaleza especializado em restaurantes, lanchonetes, bares e delivery.">
 <meta property="og:url" content="https://menucontabil.net.br/">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"AccountingService","name":"Menu Contábil","url":"https://menucontabil.net.br/","telephone":"+55-85-99644-1632","areaServed":"BR","address":{"@type":"PostalAddress","addressLocality":"Fortaleza","addressRegion":"CE","addressCountry":"BR"},"sameAs":["https://www.instagram.com/menucontabil_/"]}</script>
+<link rel="apple-touch-icon" href="icon-180.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"AccountingService","name":"Menu Contábil","legalName":"Menu Contabil Ltda","taxID":"70.510.137/0001-71","url":"https://menucontabil.net.br/","telephone":"+55-85-99644-1632","areaServed":"BR","address":{"@type":"PostalAddress","addressLocality":"Fortaleza","addressRegion":"CE","addressCountry":"BR"},"sameAs":["https://www.instagram.com/menucontabil/"]}</script>
 
 <meta name="description" content="Escritório de contabilidade em Fortaleza especializado em restaurantes, lanchonetes, bares e delivery.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,7 +32,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;background:var(--branco)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-body{background:var(--branco);color:var(--texto);font-family:var(--f);font-size:16.5px;line-height:1.65}
+body{margin:0;background:var(--branco);color:var(--texto);font-family:var(--f);font-size:16.5px;line-height:1.65}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--branco)}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--laranja);outline-offset:3px;border-radius:6px}
@@ -63,7 +64,7 @@ svg.i{width:22px;height:22px;flex:none}
 header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:6;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha)}
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:14px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.brand svg{width:29px;height:37px;flex:none}
+.brand .logo{width:29px;height:37px;flex:none}
 .brand b{font-weight:800;font-size:1.3rem;letter-spacing:-.03em;color:var(--grafite)}
 .brand b span{color:var(--laranja)}
 .brand small{display:block;font-size:.68rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--texto-2);margin-top:-2px}
@@ -188,6 +189,8 @@ footer a:hover{color:#fff}
 footer .brand b{color:#fff}
 footer .about-f{margin-top:14px;max-width:34ch}
 footer .legal{border-top:1px solid #36312D;padding-block:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-size:.84rem}
+footer .legal .emp{flex-basis:100%;line-height:1.6}
+@media (max-width:860px){footer .legal{padding-bottom:96px}}
 @media (max-width:860px){footer .cols{grid-template-columns:1fr 1fr}}
 @media (max-width:520px){footer .cols{grid-template-columns:1fr}}
 
@@ -212,10 +215,6 @@ nav.links a{white-space:nowrap}
 <body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="logo" viewBox="0 0 168 215">
-    <path d="M0 26a26 26 0 0 1 26-26h116a26 26 0 0 1 26 26v171l-16.8 18-16.8-18-16.8 18-16.8-18-16.8 18-16.8-18-16.8 18-16.8-18-16.8 18L0 197z" fill="#E4572E"/>
-    <polyline points="25,140 25,64 60,108 95,64 98,98" fill="none" stroke="#FFF8F0" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/><polyline points="74,128 94,150 144,97" fill="none" stroke="#FFF8F0" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/>
-  </symbol>
   <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4.5 20.5c.8-3.9 3.7-6.2 7.5-6.2s6.7 2.3 7.5 6.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M14 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
@@ -248,7 +247,7 @@ nav.links a{white-space:nowrap}
     <span class="l"><svg aria-hidden="true"><use href="#i-pin"/></svg>Fortaleza (CE) · Atendimento online para todo o Brasil</span>
     <span class="r">
       <a href="https://wa.me/5585996441632" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>(85) 99644-1632</a>
-      <a href="https://www.instagram.com/menucontabil_/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>@menucontabil_</a>
+      <a href="https://www.instagram.com/menucontabil/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>@menucontabil</a>
       <a class="cli-link" href="https://app.menucontabil.net.br/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-user"/></svg>Área do cliente</a>
     </span>
   </div>
@@ -257,7 +256,7 @@ nav.links a{white-space:nowrap}
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#inicio" aria-label="Menu Contábil, início">
-      <svg aria-hidden="true"><use href="#logo"/></svg>
+      <img class="logo" src="logo.svg" alt="" width="29" height="37">
       <span><b>menu <span>contábil</span></b><small>Contabilidade para Food Service</small></span>
     </a>
     <nav class="links" aria-label="Menu principal">
@@ -416,7 +415,7 @@ nav.links a{white-space:nowrap}
         <h2>Fale com um <span class="hl">contador</span></h2>
         <p>Preencha o formulário e sua mensagem será aberta no WhatsApp, já com os seus dados. Se preferir, fale direto pelos canais abaixo.</p>
         <div class="citem"><span class="ibox"><svg aria-hidden="true"><use href="#i-wa"/></svg></span><div><small>WhatsApp</small><b>(85) 99644-1632</b></div></div>
-        <div class="citem"><span class="ibox"><svg aria-hidden="true"><use href="#i-ig"/></svg></span><div><small>Instagram</small><b>@menucontabil_</b></div></div>
+        <div class="citem"><span class="ibox"><svg aria-hidden="true"><use href="#i-ig"/></svg></span><div><small>Instagram</small><b>@menucontabil</b></div></div>
         <div class="citem"><span class="ibox"><svg aria-hidden="true"><use href="#i-monitor"/></svg></span><div><small>Atendimento</small><b>Online, para todo o Brasil</b></div></div>
       </div>
       <form class="cf" id="cf" novalidate>
@@ -445,7 +444,7 @@ nav.links a{white-space:nowrap}
 <footer>
   <div class="wrap cols">
     <div>
-      <a class="brand" href="#inicio" aria-label="Menu Contábil, voltar ao início"><svg aria-hidden="true"><use href="#logo"/></svg><b>menu <span>contábil</span></b></a>
+      <a class="brand" href="#inicio" aria-label="Menu Contábil, voltar ao início"><img class="logo" src="logo.svg" alt="" width="29" height="37"><b>menu <span>contábil</span></b></a>
       <p class="about-f">Escritório de contabilidade especializado em restaurantes, lanchonetes, bares e delivery.</p>
     </div>
     <div>
@@ -460,7 +459,7 @@ nav.links a{white-space:nowrap}
       <h4>Contato</h4>
       <ul>
         <li><a href="https://wa.me/5585996441632" target="_blank" rel="noopener">WhatsApp: (85) 99644-1632</a></li>
-        <li><a href="https://www.instagram.com/menucontabil_/" target="_blank" rel="noopener">Instagram: @menucontabil_</a></li>
+        <li><a href="https://www.instagram.com/menucontabil/" target="_blank" rel="noopener">Instagram: @menucontabil</a></li>
         <li>Fortaleza, Ceará</li>
       </ul>
     </div>
@@ -468,6 +467,7 @@ nav.links a{white-space:nowrap}
   <div class="wrap legal">
     <span>© 2026 Menu Contábil. Todos os direitos reservados.</span>
     <span>Responsável técnico: Roberto Brandão · CRC/CE 30161/O-7</span>
+    <span class="emp">Menu Contabil Ltda · CNPJ 70.510.137/0001-71<br>Rua Paurillo Barroso, 670 B, Mondubim, Fortaleza/CE · CEP 60712-122</span>
   </div>
 </footer>
 
