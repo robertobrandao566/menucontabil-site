@@ -153,7 +153,7 @@ section.block{padding-block:88px}
 .citem .ibox{width:48px;height:48px}
 .citem small{display:block;font-size:.8rem;color:var(--texto-2);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
 .citem b{font-size:1.05rem;color:var(--grafite);user-select:all}
-form.cf{background:var(--branco);border:1px solid var(--linha);border-radius:16px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:16px;box-shadow:0 24px 48px -32px rgba(29,27,25,.3);min-width:0}
+form.cf{position:relative;background:var(--branco);border:1px solid var(--linha);border-radius:16px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:16px;box-shadow:0 24px 48px -32px rgba(29,27,25,.3);min-width:0}
 form.cf h3{grid-column:1/-1;font-size:1.25rem}
 form.cf label{display:grid;gap:6px;font-size:.88rem;font-weight:600;color:var(--texto);min-width:0}
 form.cf .full{grid-column:1/-1}
@@ -174,7 +174,8 @@ form.cf .btn{grid-column:1/-1}
 .ebook ul.itens svg{width:18px;height:18px;color:var(--laranja);margin-top:3px;flex:none}
 form.cf .lgpd{grid-column:1/-1;display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:.86rem;color:var(--texto-2)}
 form.cf .lgpd input{width:18px;height:18px;padding:0;margin-top:2px;flex:none;accent-color:var(--laranja)}
-form.cf .btn.off{opacity:.55}
+form.cf .btn:disabled{opacity:.6;cursor:wait}
+form.cf .aviso a{color:inherit}
 form.cf .aviso{grid-column:1/-1;font-size:.84rem;color:var(--laranja-esc);font-weight:600}
 @media (max-width:920px){.ebook{grid-template-columns:1fr;gap:36px}.ebook-capa{width:240px}}
 
@@ -201,7 +202,9 @@ footer .legal .emp{flex-basis:100%;line-height:1.6}
 .btn.cli svg{width:17px;height:17px}
 nav.links a{white-space:nowrap}
 .brand b{white-space:nowrap}
-@media (max-width:1080px){nav.links{display:none}}
+@media (max-width:1240px){nav.links{gap:18px;font-size:.92rem}}
+@media (min-width:1121px) and (max-width:1240px){.brand small{display:none}}
+@media (max-width:1120px){nav.links{display:none}}
 @media (max-width:620px){.hd-actions .btn.fale,.topbar .cli-link{display:none}}
 @media (max-width:480px){.btn.cli{padding:9px 12px;font-size:.86rem}}
 @media (max-width:400px){.brand small{display:none}}
@@ -263,6 +266,7 @@ nav.links a{white-space:nowrap}
       <a href="#sobre">Quem somos</a>
       <a href="#servicos">Serviços</a>
       <a href="#segmentos">Segmentos</a>
+      <a href="#ebook">E-book grátis</a>
       <a href="#duvidas">Dúvidas</a>
       <a href="#contato">Contato</a>
     </nav>
@@ -282,6 +286,7 @@ nav.links a{white-space:nowrap}
         <p class="lede">Cuidamos dos impostos, da folha de pagamento e da gestão do seu negócio de alimentação, para você focar na cozinha e no atendimento ao cliente.</p>
         <div class="ctas">
           <a class="btn" href="https://wa.me/5585996441632?text=Ol%C3%A1%2C%20quero%20abrir%20minha%20empresa%20com%20a%20Menu%20Cont%C3%A1bil" target="_blank" rel="noopener">Abrir minha empresa</a>
+          <a class="btn out" href="#ebook">Baixar e-book grátis</a>
         </div>
         <ul class="trust">
           <li><svg aria-hidden="true"><use href="#i-check"/></svg>Atendimento 100% digital</li>
@@ -371,23 +376,26 @@ nav.links a{white-space:nowrap}
           <li><svg aria-hidden="true"><use href="#i-check"/></svg>O que acontece se você estourar o faturamento, com simulações</li>
           <li><svg aria-hidden="true"><use href="#i-check"/></svg>Passo a passo e checklist da transição para microempresa</li>
         </ul>
-        <form class="cf" id="ef" novalidate>
-          <h3>Receba o e-book no seu WhatsApp</h3>
-          <label for="e-nome">Nome<input id="e-nome" autocomplete="name" placeholder="Seu nome"></label>
+        <form class="cf" id="ef" data-origem="Site" novalidate>
+          <h3>Preencha e baixe o e-book na hora</h3>
+          <label for="e-nome" class="full">Nome<input id="e-nome" autocomplete="name" placeholder="Seu nome"></label>
+<label for="e-fone">WhatsApp<input id="e-fone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(85) 99999-9999"></label>
+<label for="e-mail">E-mail<input id="e-mail" type="email" inputmode="email" autocomplete="email" placeholder="voce@email.com"></label>
+<div style="position:absolute;left:-9999px" aria-hidden="true"><input id="e-site" tabindex="-1" autocomplete="off"></div>
           <label for="e-seg">Segmento
             <select id="e-seg">
               <option>Restaurante</option><option>Lanchonete</option><option>Hamburgueria</option><option>Delivery</option><option>Marmitaria</option><option>Bar</option><option>Pizzaria</option><option>Outro</option>
             </select>
           </label>
-          <label for="e-sit" class="full">Situação atual
+          <label for="e-sit">Situação atual
             <select id="e-sit">
               <option>Sou MEI</option><option>Ainda não tenho CNPJ</option><option>Já sou ME ou EPP</option>
             </select>
           </label>
-          <label class="lgpd" for="e-ok"><input type="checkbox" id="e-ok">Concordo em receber o e-book e conteúdos da Menu Contábil pelo WhatsApp. Posso pedir para sair quando quiser.</label>
-          <a class="btn off" id="e-send" href="https://wa.me/5585996441632" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Receber o e-book no WhatsApp</a>
-          <p class="aviso" id="e-aviso" hidden>Preencha seu nome e marque a caixa de consentimento para continuar.</p>
-          <p class="note">O WhatsApp abre com a mensagem pronta. É só enviar que mandamos o e-book.</p>
+          <label class="lgpd" for="e-ok"><input type="checkbox" id="e-ok">Concordo que a Menu Contábil guarde estes dados e me envie conteúdos e contatos por WhatsApp e e-mail. Posso pedir para sair ou apagar meus dados quando quiser.</label>
+          <button class="btn" id="e-send" type="submit">Baixar o e-book grátis</button>
+          <p class="aviso" id="e-aviso" role="alert" hidden></p>
+          <p class="note">O download é liberado assim que você enviar. Não pedimos senha nem dados de pagamento.</p>
         </form>
       </div>
     </div>
@@ -493,22 +501,6 @@ nav.links a{white-space:nowrap}
 })();
 </script>
 
-<script>
-(function(){
-  const g=id=>document.getElementById(id);
-  const btn=g('e-send'), aviso=g('e-aviso');
-  const ok=()=>g('e-nome').value.trim()!=='' && g('e-ok').checked;
-  function build(){
-    const msg=['Olá! Quero receber o e-book gratuito "Do MEI à ME".','Nome: '+g('e-nome').value.trim(),'Segmento: '+g('e-seg').value,'Situação: '+g('e-sit').value,'Autorizo receber o e-book e conteúdos da Menu Contábil pelo WhatsApp.'].join('\n');
-    btn.href='https://wa.me/5585996441632?text='+encodeURIComponent(msg);
-    btn.classList.toggle('off',!ok());
-    if(ok()) aviso.hidden=true;
-  }
-  ['e-nome','e-seg','e-sit','e-ok'].forEach(id=>{g(id).addEventListener('input',build);g(id).addEventListener('change',build)});
-  btn.addEventListener('click',e=>{if(!ok()){e.preventDefault();aviso.hidden=false;}});
-  g('ef').addEventListener('submit',e=>e.preventDefault());
-  build();
-})();
-</script>
+<script src="ebook/form.js" defer></script>
 </body>
 </html>
